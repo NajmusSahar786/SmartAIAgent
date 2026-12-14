@@ -255,66 +255,48 @@ This approach connects natural-language requests with actual backend functionali
 
 This project demonstrates practical experience with:
 
-Building AI-powered applications using .NET.
+- Building AI-powered applications using .NET.
+- Integrating Google Gemini with ASP.NET Core.
+- Implementing AI function calling with C#.
+- Working with Microsoft Agent Framework.
+- Managing conversation sessions.
+- Creating reusable application tools.
+- Integrating Entity Framework Core with SQL Server.
+- Implementing asynchronous database operations.
+- Designing explicit approval workflows for AI-assisted actions.
+- Using dependency injection and configuration management.
 
-Integrating Google Gemini with ASP.NET Core.
-
-Implementing AI function calling with C#.
-
-Working with Microsoft Agent Framework.
-
-Managing conversation sessions.
-
-Creating reusable application tools.
-
-Integrating Entity Framework Core with SQL Server.
-
-Implementing asynchronous database operations.
-
-Designing explicit approval workflows for AI-assisted actions.
-
-Using dependency injection and configuration management.
-
-Current Limitations
+## Current Limitations
 
 This is a learning and portfolio project. The following production improvements are still recommended:
 
-Persistent conversation storage.
+- Persistent conversation storage.
+- Persistent pending approval requests.
+- Authentication and authorization.
+- Atomic, one-time approval handling.
+- Enhanced input validation.
+- Centralized exception handling and structured logging.
+- Unit and integration testing.
 
-Persistent pending approval requests.
-
-Authentication and authorization.
-
-Atomic, one-time approval handling.
-
-Enhanced input validation.
-
-Centralized exception handling and structured logging.
-
-Unit and integration testing.
-
-Future Enhancements
+## Future Enhancements
 
 Potential improvements include:
 
-Employee update and deletion workflows with confirmation.
+- Employee update and deletion workflows with confirmation.
+- Role-based access control.
+- Persistent AI conversation history.
+- Audit logging for AI-triggered operations.
+- Better observability and error handling.
+- Automated testing and CI/CD integration.
 
-Role-based access control.
+## Author
 
-Persistent AI conversation history.
+**Najmus Sahar**
 
-Audit logging for AI-triggered operations.
+GitHub: [@NajmusSahar786](https://github.com/NajmusSahar786)
 
-Better observability and error handling.
-
-Automated testing and CI/CD integration.
-
-Author
-
-Najmus Sahar
-
-GitHub: @NajmusSahar786
+---
 
 If you find this project useful, feel free to explore the repository and share your feedback.
 
-Built with C#, ASP.NET Core, Google Gemini, and SQL Server.
+**Built with C#, ASP.NET Core, Google Gemini, and SQL Server.**

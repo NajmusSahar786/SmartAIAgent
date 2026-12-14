@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartAIAgent")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5d160f7f011632fde88905cc2b75dace619912f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartAIAgent")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartAIAgent")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
